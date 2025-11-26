@@ -1,0 +1,35 @@
+# Backend Dependencies for Web Content Search Application
+# Install these with: pip install -r requirements.txt
+
+# Flask - Web framework for creating the API server
+flask==3.0.0
+
+# Flask-CORS - Enables Cross-Origin Resource Sharing
+# WHY: Allows React frontend (port 3000) to talk to Flask backend (port 5000)
+flask-cors==4.0.0
+
+# Requests - For fetching HTML content from websites
+# WHY: Downloads webpage content from any URL
+requests==2.31.0
+
+# BeautifulSoup4 - HTML parser
+# WHY: Extracts clean text from HTML, removes scripts/styles
+beautifulsoup4==4.12.2
+
+# ChromaDB - Vector database for semantic search (using pure Python implementation)
+# WHY: Stores text embeddings and performs similarity search
+chromadb
+
+# Sentence Transformers - Creates text embeddings
+# WHY: Converts text to numbers that represent meaning
+sentence-transformers
+
+# Alternative token counter (nltk-based, no Rust required)
+# WHY: Counts tokens to ensure chunks are ≤ 500 tokens
+nltk
+
+# Additional dependencies that come with the above packages:
+# - torch (PyTorch) - Required by sentence-transformers
+# - transformers - Required by sentence-transformers
+# - numpy - For numerical operations
+# - pydantic - For data validation
