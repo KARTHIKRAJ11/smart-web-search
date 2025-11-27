@@ -111,6 +111,7 @@ body {
   border-radius: 10px;
   transition: all 0.3s ease;
   background: #fafafa;
+  color: #1a1a1a;
 }
 
 .form-input:focus {

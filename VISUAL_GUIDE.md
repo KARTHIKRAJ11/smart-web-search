@@ -1,6 +1,6 @@
 # Visual Project Summary
 
-## 🎯 What We Built - In Simple Terms
+## 🎯 What I Built - In Simple Terms
 
 **Smart Web Search** - A modern semantic search application with a professional dashboard.
 
@@ -150,11 +150,7 @@ Imagine you want to search through a book, but instead of just finding pages wit
 │                          ↓                                      │
 │  ┌───────────────────────────────────────────────────────┐    │
 │  │ STEP 7: Return Results                               │    │
-│  │ ───────────────────────────────────────────────────   │    │
-│  │ • Format as JSON                                     │    │
-│  │ • Include chunk, similarity %, distance, HTML        │    │
-│  │ • Send back to frontend                              │    │
-│  │                                                       │    │
+│  │ ─                         │    │
 │  │ Returns: {                                           │    │
 │  │   matches: [                                         │    │
 │  │     {chunk: "text1", similarity: 92,                │    │
@@ -225,7 +221,11 @@ Imagine you want to search through a book, but instead of just finding pages wit
 
 ### Traditional Keyword Search:
 ```
-You search: "automobile"
+You search: "automobile"──────────────────────────────────────────────────   │    │
+│  │ • Format as JSON                                     │    │
+│  │ • Include chunk, similarity %, distance, HTML        │    │
+│  │ • Send back to frontend                              │    │
+│  │                              
 ┌─────────────────────────────────────┐
 │ ✓ Found: "...the automobile was..." │
 │ ✗ Missed: "...the car was..."       │
